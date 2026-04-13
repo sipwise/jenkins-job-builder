@@ -8,6 +8,6 @@ sphinx>=4.4.0
 testtools>=1.4.0 # MIT
 tox>=2.9.1 # MIT
 sphinxcontrib-programoutput
-pytest==7.1.2
+pytest==9.0.3
 pytest-mock==3.7.0
 pytest-parallel==0.1.1
